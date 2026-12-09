@@ -1,6 +1,6 @@
-# Unreleased
+# 9.0.0
 
-> Oct 20, 2026
+> Des 09, 2026
 
 - :boom: **Breaking** Update to Angular v22 [(#969)](https://github.com/folkehelseinstituttet/Fhi.Frontend.Demo/pull/967)
 
